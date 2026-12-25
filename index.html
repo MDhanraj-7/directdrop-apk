@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DirectDrop — Official Android APK</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;background:#0B0E14;color:#F3F4F6;font-family:system-ui,-apple-system,sans-serif}
+.card{width:100%;max-width:420px;background:#121722;border:1px solid rgba(230,184,92,.35);border-radius:22px;padding:26px 22px;text-align:center}
+h1{font-family:Georgia,serif;font-size:30px;margin:10px 0 6px;color:#F3CE7A}
+p{font-size:13.5px;color:#9CA3AF;line-height:1.55;margin:0 0 18px}
+.btn{display:block;width:100%;padding:14px;border-radius:14px;background:linear-gradient(135deg,#F3CE7A,#D4A042);color:#14110A;font-weight:800;font-size:15px;text-decoration:none}
+.meta{margin-top:14px;font-size:12px;color:#6EE7B7}.foot{margin-top:18px;font-size:11px;color:#6B7280;letter-spacing:1.2px}
+</style></head><body><div class="card"><h1>DirectDrop</h1>
+<p>Standalone Offline P2P Transfer • QR &amp; 4-Digit PIN • Wi-Fi / Hotspot / USB • SHA-256 Verified • Auto HEIC→JPG</p>
+<a class="btn" href="https://github.com/MDhanraj-7/directdrop-apk/releases/latest/download/DirectDrop.apk">↓ Download DirectDrop.apk</a>
+<div id="ver" class="meta">Checking latest signed release...</div>
+<div class="foot">Crafted by M.D.</div></div>
+<script>fetch('https://github.com/MDhanraj-7/directdrop-apk/releases/latest/download/version.json?t='+Date.now()).then(r=>r.json()).then(d=>{document.getElementById('ver').textContent='Latest Signed Release: v'+d.versionName;}).catch(()=>{});</script></body></html>
